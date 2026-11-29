@@ -1,5 +1,5 @@
 astropy==8.0.2
-astropy-iers-data>=0.2026.6.22.1.23.34
+astropy-iers-data>=0.2026.11.23.0.35.53
 certifi==2026.10.18
 contourpy==1.4.0
 cycler==0.12.1
