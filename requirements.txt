@@ -16,7 +16,7 @@ plotly==7.1.0
 pyerfa==2.0.1.5
 pyparsing==3.3.2
 python-dateutil==4.0.0
-PyYAML==6.0.3
+PyYAML==6.0.4
 seaborn==0.13.2
 sgp4==2.27
 six==1.17.0
